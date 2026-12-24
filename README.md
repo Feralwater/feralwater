@@ -1,6 +1,6 @@
 ### I build software with AI agents
 
-Agents write the code. I own the result. Frontend engineer in fintech, based in Warsaw.
+Agents write the code. I own the result. Software engineer in fintech, based in Warsaw.
 
 #### At work
 
